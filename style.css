@@ -1,0 +1,161 @@
+
+/* General styling for the whole website */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8f8f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Header section */
+header {
+    background-color: #687442;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* General section styling */
+section {
+    padding: 40px 8%;
+}
+
+section h2 {
+    color: #687442;
+    margin-bottom: 15px;
+}
+
+/* Home section */
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #e8ebdc;
+    min-height: 300px;
+    gap: 20px;
+}
+
+.hero h2 {
+    font-size: 30px;
+}
+
+.hero img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    border: 3px solid #687442;
+    object-fit: cover;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #687442;
+    color: white;
+    padding: 10px 15px;
+    text-decoration: none;
+    margin-top: 15px;
+    border-radius: 5px;
+}
+
+.button:hover {
+    background-color: #4f5b30;
+}
+
+/* Education section */
+.education-box {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-left: 4px solid #687442;
+}
+
+/* Skills section */
+.skills-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.skills-list span {
+    background-color: #e8ebdc;
+    padding: 8px 12px;
+    border-radius: 4px;
+}
+
+/* Projects section - CSS Grid */
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project-card {
+    background-color: white;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.project-card h3 {
+    color: #687442;
+    margin-bottom: 10px;
+}
+
+/* Contact section */
+#contact {
+    background-color: #e8ebdc;
+}
+
+/* Footer section */
+footer {
+    background-color: #687442;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Styling for smaller screens */
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+}
